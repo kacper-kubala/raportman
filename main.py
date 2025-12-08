@@ -1,5 +1,19 @@
 import datetime
 
+
+def load_history():
+    print("====HISTORICAL RAPORTS====")
+
+    try:
+        with open("database.txt", "r") as database:
+            for line in database:
+                print(line.strip())
+    except FileNotFoundError:
+        print('It is your first input.')
+    print('-------------------------\n')
+
+load_history()
+
 product_list = []
 price_list = []
 
